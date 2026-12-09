@@ -1,20 +1,20 @@
 {
-  "name": "jambo",
-  "package": "jambo",
-  "version": "1.0.0",
-  "title": "مكتبة jambo — مكتبة jambo للغة APL للغة APL",
-  "description": "مكتبة jambo للغة APL. كلمات عربية للغة APL تلف حزمة jambo.",
-  "entry": "jambo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jambo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jambo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jambo"
+ "name": "jambo",
+ "package": "jambo",
+ "version": "1.0.0",
+ "title": "مكتبة jambo للغة APL",
+ "description": "مكتبة jambo للغة APL. كلمات عربية للغة APL تلف حزمة jambo.",
+ "entry": "jambo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jambo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jambo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jambo"
 }
