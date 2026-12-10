@@ -3,7 +3,7 @@
  "package": "jambo",
  "version": "1.0.0",
  "title": "مكتبة jambo للغة APL",
- "description": "مكتبة jambo للغة APL. كلمات عربية للغة APL تلف حزمة jambo.",
+ "description": "تحويل مخططات JSON إلى نماذج pydantic بأسماء عربية: الأنواع والمصفوفات.",
  "entry": "jambo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
